@@ -2,7 +2,7 @@ This work was made possible through the PAN Localization Project, (http://www.PA
 - We apologize for robotizing his manly natural voice to suit our selfish motives!
 
 
-Team members of Katha: Bangla Text to Speech (Bangla TTS):
+#### Team members of Katha: Bangla Text to Speech (Bangla TTS):
 * Firoj Alam
 * S. M. Murtoza Habib
 * Shammur Absar Chowdhury
@@ -10,7 +10,7 @@ Team members of Katha: Bangla Text to Speech (Bangla TTS):
 * Mr. Kamrul Hayder (Lexicon Development)
 * Mumit Khan, PhD
 
-And other members, who significantly contributed to this project. 
+#### And other members, who significantly contributed to this project. 
 * Naira Khan
 * Rabia Sultana Ummi
 * Dil Afroza Sultana
