@@ -2,6 +2,8 @@
 
 **Katha: Bangla Text to Speech** is a software package for the  Bangla language which can help to tackle the illiteracy problem, empower the  visually impaired and increase the possibilities of improved human-machine  interaction. This project aims to develop a TTS system for Bangla using diphone  and unit selection concatenation techniques based on the Festival speech  synthesis technology.
 
+The **Katha: Bangla Text to Speech** has been developed during the time 2007-2011, at CRBLP (currently does not exist), BRAC University. Due to the lack resources, the support has been discontinued. As a part of the research team, we are maintaining this project and hosted on github (previously hosted at [sourceforge](https://sourceforge.net/projects/blp/files/Katha_Bangla_TTS/)). The goal is make it publicly available for it's wider research uses. From the begining of 2017, [Cognitive Insight Research Lab](http://cogniinsight.com/) will provide continuous support to extend its research work.
+
 ## Different modules of TTS project:
 
 ### Phoneme inventory:
