@@ -1,4 +1,5 @@
-#Welcome to the Katha-Bangla-TTS wiki!
+# Welcome to the Katha: Bangla Text to Speech wiki!
+
 **Katha: Bangla Text to Speech** is a software package for the  Bangla language which can help to tackle the illiteracy problem, empower the  visually impaired and increase the possibilities of improved human-machine  interaction. This project aims to develop a TTS system for Bangla using diphone  and unit selection concatenation techniques based on the Festival speech  synthesis technology.
 
 ## Different modules of TTS project:
