@@ -19,3 +19,5 @@ In linguistics, intonation is a variation  of pitch while speaking which is not 
 ### Diphone database for TTS:
 Developed a diphone database  consisting 4355 diphones. Diphone is the number of square of phones. We  identified 30 consonants, 14 vowels and 21 diphthong phonemes. This includes  designing nonsense sentences from diphone list, recording by professional  speaker, splitting and labeling. 
 [Please download speech corpora](https://sourceforge.net/projects/blp/files/Speech_Corpora/)
+
+**Katha: Bangla Text To Speech** is a free software; you can  redistribute it and/or modify it under the terms of the GNU General Public  License as published by the Free Software Foundation; either version 2, or (at  your option) any later version.
