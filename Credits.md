@@ -10,7 +10,7 @@ Team members of Katha: Bangla Text to Speech (Bangla TTS):
 * Mr. Kamrul Hayder (Lexicon Development)
 * Mumit Khan, PhD
 
-And other colleagues of the Center for Research on Bangla Language Processing (CRBLP), BRAC University
+And other members, who significantly contributed to this project. 
 * Naira Khan
 * Rabia Sultana Ummi
 * Dil Afroza Sultana
