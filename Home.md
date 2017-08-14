@@ -4,6 +4,8 @@
 
 The **Katha: Bangla Text to Speech** has been developed during the time 2007-2011, at CRBLP (currently does not exist), BRAC University. Due to the lack resources, the support has been discontinued. As a part of the research team, we are maintaining this project and hosted on github (previously hosted at [sourceforge](https://sourceforge.net/projects/blp/files/Katha_Bangla_TTS/)). The goal is make it publicly available for it's wider research uses. From the begining of 2017, [Cognitive Insight Research Lab](http://cogniinsight.com/) will provide continuous support to extend its research work.
 
+Have feedback on **Katha: Bangla Text to Speech**? Let[@github](https://twitter.com/intent/tweet?text=@github%20&related=github&url=https://github.com/firojalam/Katha-Bangla-TTS/wiki) know on Twitter.
+
 ## Different modules of TTS project:
 
 ### Phoneme inventory:
