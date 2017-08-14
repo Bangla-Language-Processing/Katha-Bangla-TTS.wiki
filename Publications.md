@@ -5,12 +5,11 @@
 ```bib
 
 @inproceedings{alam2011bangla,
-	Author = {Alam, Firoj and Habib, SM Murtoza and Khan, Mumit},
+	Author = {Alam, Firoj and Habib, S.M. Murtoza and Khan, Mumit},
 	Booktitle = {Conference on Human Language Technology for Development (HLTD 2011), Alexandria, Egypt},
 	Pages = {02--05},
 	Title = {Bangla Text to Speech using Festival},
 	Year = {2011}}
-
 
 @inproceedings{murtoza2011phonetically,
 	Author = {Murtoza, SM and Alam, Firoj and Sultana, Rabia and Absar, Shammur and Khan, Mumit},
@@ -20,7 +19,6 @@
 	Title = {Phonetically balanced Bangla speech corpus},
 	Year = {2011}}
 
-
 @inproceedings{alam2008text,
 	Author = {Alam, Firoj and Habib, SM and Khan, Mumit},
 	Booktitle = {Conference on Language and Technology},
@@ -28,20 +26,16 @@
 	Title = {Text normalization system for Bangla},
 	Year = {2009}}
 
-
 @inproceedings{alam2010development,
 	Author = {Alam, Firoj and Habib, SM and Sultana, Dil Afroza and Khan, Mumit},
 	Booktitle = {Spoken Language Technologies for Under-resourced language},
 	Title = {Development of annotated Bangla speech corpora},
 	Year = {2010}}
 
-
 @inproceedings{alam2008acoustic,
 	Address = {Vietnam},
 	Author = {Alam, Firoj and Habib, SM Murtoza and Mumit Khan},
 	Booktitle = {Proc. Spoken Language Technologies for Under-resourced language (SLTU'08)},
-	Date-Added = {2014-12-21 14:35:33 +0000},
-	Date-Modified = {2014-12-21 14:44:30 +0000},
 	Pages = {5--7},
 	Title = {Acoustic Analysis of Bangla Consonants},
 	Year = {2008}}
@@ -54,5 +48,4 @@
 	Title = {Text to speech for Bangla language using festival},
 	Volume = {1},
 	Year = {2007}}
-
 ```
