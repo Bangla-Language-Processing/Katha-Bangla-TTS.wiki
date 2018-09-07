@@ -3,12 +3,12 @@ This work was made possible through the PAN Localization Project, (http://www.PA
 
 
 #### Team members of Katha: Bangla Text to Speech (Bangla TTS):
-* Firoj Alam
+* Dr. Firoj Alam
 * S. M. Murtoza Habib
-* Shammur Absar Chowdhury
+* Dr. Shammur Absar Chowdhury
 * Mahmud Hossain (Diphone Labeling)
 * Mr. Kamrul Hayder (Lexicon Development)
-* Mumit Khan, PhD
+* Dr. Mumit Khan
 
 #### And other members, who significantly contributed to this project. 
 * Naira Khan
